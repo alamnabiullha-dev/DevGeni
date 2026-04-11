@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "https://devgeni-backends-xa23.onrender.com",
+    baseURL: "https://devgeni-backends-xa23.onrender.com/api",
 });
 
 API.interceptors.request.use((req) => {
